@@ -66,7 +66,7 @@ export default function ProjectsSection() {
                 </span>
 
                 <span className="md:col-span-7">
-                  <span className="block text-[clamp(1.85rem,8vw,4.8rem)] leading-[0.96] tracking-[-0.07em] md:leading-[0.9]">
+                  <span className="block text-[clamp(1.4rem,3.2vw,3.2rem)] leading-[0.96] tracking-[-0.07em] md:leading-[0.9]">
                     {project.title}
                   </span>
 
